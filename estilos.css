@@ -1,0 +1,156 @@
+/* ===== VARIABLES ===== */
+:root {
+  /* Paleta de colores */
+  --color-principal: hsl(215, 65%, 32%);
+  --color-principal-claro: hsl(215, 65%, 92%);
+  --color-acento: #c2410c;
+  --color-fondo: #f8fafc;
+  --color-texto: #1e293b;
+
+  /* Tipografias */
+  --fuente-texto: 'Segoe UI', Roboto, Arial, sans-serif;
+  --fuente-titulos: Georgia, 'Times New Roman', serif;
+
+  /* Tamanos */
+  --tam-texto: 1rem;
+  --tam-titulo: 2.5rem;
+}
+
+/* ===== BASE ===== */
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente-texto);
+  font-size: var(--tam-texto);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 1.5rem;
+}
+
+header {
+  background-color: var(--color-principal-claro);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h1, h2, h3 {
+  color: var(--color-principal);
+  font-family: var(--fuente-titulos);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: var(--tam-titulo);
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.75rem;
+  border-bottom: 2px solid var(--color-principal-claro);
+  padding-bottom: 0.3rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== ENLACES ===== */
+a {
+  color: var(--color-acento);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-principal);
+  text-decoration: underline;
+}
+
+/* ===== NAVEGACION Y PIE ===== */
+nav a {
+  color: var(--color-principal);
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+footer {
+  margin-top: 2.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--color-principal-claro);
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: var(--color-principal);
+}
+
+/* ===== CLASES Y COMPONENTES ===== */
+.proyecto {
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid var(--color-principal);
+  background-color: var(--color-principal-claro);
+}
+
+.proyecto h3 {
+  color: var(--color-acento);
+  margin-top: 0;
+}
+
+.tabla-datos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.tabla-datos th,
+.tabla-datos td {
+  border: 1px solid var(--color-principal);
+  padding: 0.6rem;
+  text-align: left;
+}
+
+.tabla-datos th {
+  background-color: var(--color-principal);
+  color: var(--color-fondo);
+}
+
+.formulario-contacto label {
+  display: block;
+  font-weight: bold;
+  margin-top: 0.8rem;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  font-family: var(--fuente-texto);
+  font-size: var(--tam-texto);
+}
+
+.formulario-contacto button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: var(--color-principal);
+  color: var(--color-fondo);
+  border: none;
+  font-family: var(--fuente-texto);
+  font-size: var(--tam-texto);
+  cursor: pointer;
+}
